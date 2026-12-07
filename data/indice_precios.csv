@@ -1,0 +1,195 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+Asunción (Paraguay),venta,todos,24592,157500,101455.0,270000.0,157500,1639.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-asuncion-paraguay,diciembre de 2026
+Asunción (Paraguay),venta,Apartamentos,12906,135100,,,135100,1919.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-asuncion-paraguay,diciembre de 2026
+Asunción (Paraguay),venta,Casas,9337,260000,,,260000,926.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-asuncion-paraguay,diciembre de 2026
+Asunción (Paraguay),venta,Estudios y apartaestudios,2349,69364,,,69364,1933.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-asuncion-paraguay,diciembre de 2026
+"Barcequillo, San Lorenzo (Paraguay)",venta,todos,32,110277,103582.0,149746.0,110277,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-barcequillo-san-lorenzo-paraguay,diciembre de 2026
+"Barcequillo, San Lorenzo (Paraguay)",venta,Casas,31,110277,,,110277,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-barcequillo-san-lorenzo-paraguay,diciembre de 2026
+"Bella Vista, Asunción (Paraguay)",venta,todos,115,235000,129969.0,280000.0,235000,1667.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-bella-vista-asuncion-paraguay,diciembre de 2026
+"Bella Vista, Asunción (Paraguay)",venta,Apartamentos,66,183678,,,183678,1997.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-bella-vista-asuncion-paraguay,diciembre de 2026
+"Bella Vista, Asunción (Paraguay)",venta,Casas,49,295000,,,295000,862.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-bella-vista-asuncion-paraguay,diciembre de 2026
+"Bernardino Caballero, Asunción (Paraguay)",venta,todos,81,213389,141785.0,245790.0,213389,767.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-bernardino-caballero-asuncion-paraguay,diciembre de 2026
+"Bernardino Caballero, Asunción (Paraguay)",venta,Casas,46,214647,,,214647,633.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-bernardino-caballero-asuncion-paraguay,diciembre de 2026
+"Cañada del Ybyray, Asunción (Paraguay)",venta,todos,50,141530,128800.0,157500.0,141530,1799.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-canada-del-ybyray-asuncion-paraguay,diciembre de 2026
+"Cañada del Ybyray, Asunción (Paraguay)",venta,Apartamentos,41,141530,,,141530,1810.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-canada-del-ybyray-asuncion-paraguay,diciembre de 2026
+"Catedral, Asunción (Paraguay)",venta,todos,154,150000,85018.0,250000.0,150000,756.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-catedral-asuncion-paraguay,diciembre de 2026
+"Catedral, Asunción (Paraguay)",venta,Apartamentos,65,119729,,,119729,977.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-catedral-asuncion-paraguay,diciembre de 2026
+"Catedral, Asunción (Paraguay)",venta,Casas,74,170000,,,170000,560.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-catedral-asuncion-paraguay,diciembre de 2026
+"Centro, Asunción (Paraguay)",venta,todos,227,120000,80750.0,165416.0,120000,656.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-centro-asuncion-paraguay,diciembre de 2026
+"Centro, Asunción (Paraguay)",venta,Apartamentos,111,98367,,,98367,1122.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-centro-asuncion-paraguay,diciembre de 2026
+"Centro, Asunción (Paraguay)",venta,Casas,110,152194,,,152194,485.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-centro-asuncion-paraguay,diciembre de 2026
+"Ciudad Nueva, Asunción (Paraguay)",venta,todos,258,230000,148000.0,450000.0,230000,1194.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ciudad-nueva-asuncion-paraguay,diciembre de 2026
+"Ciudad Nueva, Asunción (Paraguay)",venta,Apartamentos,98,160000,,,160000,1500.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ciudad-nueva-asuncion-paraguay,diciembre de 2026
+"Ciudad Nueva, Asunción (Paraguay)",venta,Casas,157,260000,,,260000,821.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ciudad-nueva-asuncion-paraguay,diciembre de 2026
+"Dr. Francia, Asunción (Paraguay)",venta,todos,40,116579,108702.0,140000.0,116579,438.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-dr-francia-asuncion-paraguay,diciembre de 2026
+"Dr. Francia, Asunción (Paraguay)",venta,Casas,32,129077,,,129077,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-dr-francia-asuncion-paraguay,diciembre de 2026
+Fernando de la Mora (Paraguay),venta,todos,1175,141785,83715.0,236308.0,141785,897.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-fernando-de-la-mora-paraguay,diciembre de 2026
+Fernando de la Mora (Paraguay),venta,Apartamentos,308,76900,,,76900,1350.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-fernando-de-la-mora-paraguay,diciembre de 2026
+Fernando de la Mora (Paraguay),venta,Casas,812,180585,,,180585,729.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-fernando-de-la-mora-paraguay,diciembre de 2026
+Fernando de la Mora (Paraguay),venta,Estudios y apartaestudios,55,40845,,,40845,1344.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-fernando-de-la-mora-paraguay,diciembre de 2026
+"Gral. Diaz, Asunción (Paraguay)",venta,todos,102,118154,65000.0,155963.0,118154,919.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-gral-diaz-asuncion-paraguay,diciembre de 2026
+"Gral. Diaz, Asunción (Paraguay)",venta,Apartamentos,49,82000,,,82000,1297.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-gral-diaz-asuncion-paraguay,diciembre de 2026
+"Gral. Diaz, Asunción (Paraguay)",venta,Casas,47,155963,,,155963,471.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-gral-diaz-asuncion-paraguay,diciembre de 2026
+"Herrera, Asunción (Paraguay)",venta,todos,830,140000,87000.0,238857.0,140000,1642.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-herrera-asuncion-paraguay,diciembre de 2026
+"Herrera, Asunción (Paraguay)",venta,Apartamentos,526,132000,,,132000,1702.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-herrera-asuncion-paraguay,diciembre de 2026
+"Herrera, Asunción (Paraguay)",venta,Casas,213,299324,,,299324,950.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-herrera-asuncion-paraguay,diciembre de 2026
+"Herrera, Asunción (Paraguay)",venta,Estudios y apartaestudios,91,70000,,,70000,1778.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-herrera-asuncion-paraguay,diciembre de 2026
+"Hipódromo, Asunción (Paraguay)",venta,todos,100,182483,129914.0,220139.0,182483,676.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-hipodromo-asuncion-paraguay,diciembre de 2026
+"Hipódromo, Asunción (Paraguay)",venta,Casas,96,189047,,,189047,676.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-hipodromo-asuncion-paraguay,diciembre de 2026
+"Isla Bogado, Luque (Paraguay)",venta,todos,45,80345,44111.0,94523.0,80345,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-isla-bogado-luque-paraguay,diciembre de 2026
+"Isla Bogado, Luque (Paraguay)",venta,Casas,44,83496,,,83496,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-isla-bogado-luque-paraguay,diciembre de 2026
+"Itá Enramada, Asunción (Paraguay)",venta,todos,143,170000,122376.0,300000.0,170000,667.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ita-enramada-asuncion-paraguay,diciembre de 2026
+"Itá Enramada, Asunción (Paraguay)",venta,Casas,137,170000,,,170000,667.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ita-enramada-asuncion-paraguay,diciembre de 2026
+"Jara, Asunción (Paraguay)",venta,todos,822,162900,97719.0,252062.0,162900,1430.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-jara-asuncion-paraguay,diciembre de 2026
+"Jara, Asunción (Paraguay)",venta,Apartamentos,394,125000,,,125000,1617.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-jara-asuncion-paraguay,diciembre de 2026
+"Jara, Asunción (Paraguay)",venta,Casas,353,252062,,,252062,933.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-jara-asuncion-paraguay,diciembre de 2026
+"Jara, Asunción (Paraguay)",venta,Estudios y apartaestudios,75,58554,,,58554,1706.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-jara-asuncion-paraguay,diciembre de 2026
+"La Encarnación, Asunción (Paraguay)",venta,todos,289,165416,118154.0,250000.0,165416,889.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-la-encarnacion-asuncion-paraguay,diciembre de 2026
+"La Encarnación, Asunción (Paraguay)",venta,Apartamentos,102,110139,,,110139,1172.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-la-encarnacion-asuncion-paraguay,diciembre de 2026
+"La Encarnación, Asunción (Paraguay)",venta,Casas,181,220000,,,220000,512.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-la-encarnacion-asuncion-paraguay,diciembre de 2026
+Lambaré (Paraguay),venta,todos,1194,141785,102400.0,212677.0,141785,710.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-lambare-paraguay,diciembre de 2026
+Lambaré (Paraguay),venta,Apartamentos,148,88222,,,88222,1123.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-lambare-paraguay,diciembre de 2026
+Lambaré (Paraguay),venta,Casas,1035,149662,,,149662,639.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-lambare-paraguay,diciembre de 2026
+"Las Carmelitas, Asunción (Paraguay)",venta,todos,490,156969,110000.0,301179.0,156969,2000.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-carmelitas-asuncion-paraguay,diciembre de 2026
+"Las Carmelitas, Asunción (Paraguay)",venta,Apartamentos,353,140210,,,140210,2066.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-carmelitas-asuncion-paraguay,diciembre de 2026
+"Las Carmelitas, Asunción (Paraguay)",venta,Casas,96,540000,,,540000,1421.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-carmelitas-asuncion-paraguay,diciembre de 2026
+"Las Carmelitas, Asunción (Paraguay)",venta,Estudios y apartaestudios,41,92000,,,92000,2434.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-carmelitas-asuncion-paraguay,diciembre de 2026
+"Las Lomas, Asunción (Paraguay)",venta,todos,1987,128000,93000.0,190000.0,128000,2177.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-lomas-asuncion-paraguay,diciembre de 2026
+"Las Lomas, Asunción (Paraguay)",venta,Apartamentos,1451,139000,,,139000,2187.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-lomas-asuncion-paraguay,diciembre de 2026
+"Las Lomas, Asunción (Paraguay)",venta,Casas,149,360000,,,360000,1250.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-lomas-asuncion-paraguay,diciembre de 2026
+"Las Lomas, Asunción (Paraguay)",venta,Estudios y apartaestudios,387,81193,,,81193,2325.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-lomas-asuncion-paraguay,diciembre de 2026
+"Las Mercedes, Asunción (Paraguay)",venta,todos,1171,163995,120000.0,260000.0,163995,1567.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-mercedes-asuncion-paraguay,diciembre de 2026
+"Las Mercedes, Asunción (Paraguay)",venta,Apartamentos,866,149500,,,149500,1659.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-mercedes-asuncion-paraguay,diciembre de 2026
+"Las Mercedes, Asunción (Paraguay)",venta,Casas,245,350000,,,350000,893.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-mercedes-asuncion-paraguay,diciembre de 2026
+"Las Mercedes, Asunción (Paraguay)",venta,Estudios y apartaestudios,60,62323,,,62323,1704.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-las-mercedes-asuncion-paraguay,diciembre de 2026
+"Laurelty, Luque (Paraguay)",venta,todos,94,114139,91766.0,144196.0,114139,573.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-laurelty-luque-paraguay,diciembre de 2026
+"Laurelty, Luque (Paraguay)",venta,Casas,91,118154,,,118154,573.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-laurelty-luque-paraguay,diciembre de 2026
+"Loma Pytá, Asunción (Paraguay)",venta,todos,324,142605,76209.0,204800.0,142605,1217.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-loma-pyta-asuncion-paraguay,diciembre de 2026
+"Loma Pytá, Asunción (Paraguay)",venta,Apartamentos,75,90182,,,90182,1557.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-loma-pyta-asuncion-paraguay,diciembre de 2026
+"Loma Pytá, Asunción (Paraguay)",venta,Casas,204,178756,,,178756,883.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-loma-pyta-asuncion-paraguay,diciembre de 2026
+"Loma Pytá, Asunción (Paraguay)",venta,Estudios y apartaestudios,45,45357,,,45357,1524.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-loma-pyta-asuncion-paraguay,diciembre de 2026
+"Los Laureles, Asunción (Paraguay)",venta,todos,504,153807,105600.0,280000.0,153807,1667.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-los-laureles-asuncion-paraguay,diciembre de 2026
+"Los Laureles, Asunción (Paraguay)",venta,Apartamentos,251,132000,,,132000,1844.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-los-laureles-asuncion-paraguay,diciembre de 2026
+"Los Laureles, Asunción (Paraguay)",venta,Casas,182,330044,,,330044,980.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-los-laureles-asuncion-paraguay,diciembre de 2026
+"Los Laureles, Asunción (Paraguay)",venta,Estudios y apartaestudios,71,79500,,,79500,1815.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-los-laureles-asuncion-paraguay,diciembre de 2026
+Luque (Paraguay),venta,todos,2599,99249,66899.0,157539.0,99249,972.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-luque-paraguay,diciembre de 2026
+Luque (Paraguay),venta,Apartamentos,576,78075,,,78075,1452.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-luque-paraguay,diciembre de 2026
+Luque (Paraguay),venta,Casas,1896,121069,,,121069,776.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-luque-paraguay,diciembre de 2026
+Luque (Paraguay),venta,Estudios y apartaestudios,127,52750,,,52750,1607.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-luque-paraguay,diciembre de 2026
+"Manorá, Asunción (Paraguay)",venta,todos,506,210000,130964.0,428991.0,210000,2356.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-manora-asuncion-paraguay,diciembre de 2026
+"Manorá, Asunción (Paraguay)",venta,Apartamentos,354,199750,,,199750,2520.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-manora-asuncion-paraguay,diciembre de 2026
+"Manorá, Asunción (Paraguay)",venta,Casas,112,547500,,,547500,1490.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-manora-asuncion-paraguay,diciembre de 2026
+"Manorá, Asunción (Paraguay)",venta,Estudios y apartaestudios,40,75900,,,75900,2378.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-manora-asuncion-paraguay,diciembre de 2026
+"Marambure, Luque (Paraguay)",venta,todos,33,120396,83811.0,173293.0,120396,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-marambure-luque-paraguay,diciembre de 2026
+"Marambure, Luque (Paraguay)",venta,Casas,33,120396,,,120396,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-marambure-luque-paraguay,diciembre de 2026
+"Mariscal Estigarribia, Asunción (Paraguay)",venta,todos,433,275000,135000.0,590000.0,275000,1600.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mariscal-estigarribia-asuncion-paraguay,diciembre de 2026
+"Mariscal Estigarribia, Asunción (Paraguay)",venta,Apartamentos,191,135000,,,135000,1889.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mariscal-estigarribia-asuncion-paraguay,diciembre de 2026
+"Mariscal Estigarribia, Asunción (Paraguay)",venta,Casas,220,550000,,,550000,1212.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mariscal-estigarribia-asuncion-paraguay,diciembre de 2026
+"Mariscal López, Asunción (Paraguay)",venta,todos,313,310000,151237.0,650000.0,310000,1518.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mariscal-lopez-asuncion-paraguay,diciembre de 2026
+"Mariscal López, Asunción (Paraguay)",venta,Apartamentos,119,141000,,,141000,1787.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mariscal-lopez-asuncion-paraguay,diciembre de 2026
+"Mariscal López, Asunción (Paraguay)",venta,Casas,190,527500,,,527500,1292.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mariscal-lopez-asuncion-paraguay,diciembre de 2026
+"Mbachío, Lambaré (Paraguay)",venta,todos,37,149662,123668.0,204800.0,149662,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mbachio-lambare-paraguay,diciembre de 2026
+"Mbachío, Lambaré (Paraguay)",venta,Casas,37,149662,,,149662,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mbachio-lambare-paraguay,diciembre de 2026
+"Mbocayaty, Asunción (Paraguay)",venta,todos,244,250000,176884.0,430000.0,250000,1396.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mbocayaty-asuncion-paraguay,diciembre de 2026
+"Mbocayaty, Asunción (Paraguay)",venta,Apartamentos,59,175000,,,175000,2045.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mbocayaty-asuncion-paraguay,diciembre de 2026
+"Mbocayaty, Asunción (Paraguay)",venta,Casas,184,254531,,,254531,1262.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mbocayaty-asuncion-paraguay,diciembre de 2026
+"Mburicaó, Asunción (Paraguay)",venta,todos,342,252062,154498.0,450000.0,252062,1472.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburicao-asuncion-paraguay,diciembre de 2026
+"Mburicaó, Asunción (Paraguay)",venta,Apartamentos,126,154388,,,154388,1878.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburicao-asuncion-paraguay,diciembre de 2026
+"Mburicaó, Asunción (Paraguay)",venta,Casas,213,395000,,,395000,1174.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburicao-asuncion-paraguay,diciembre de 2026
+"Mburucuyá, Asunción (Paraguay)",venta,todos,1422,265000,140000.0,525000.0,265000,1800.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburucuya-asuncion-paraguay,diciembre de 2026
+"Mburucuyá, Asunción (Paraguay)",venta,Apartamentos,827,190000,,,190000,2130.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburucuya-asuncion-paraguay,diciembre de 2026
+"Mburucuyá, Asunción (Paraguay)",venta,Casas,519,400000,,,400000,1300.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburucuya-asuncion-paraguay,diciembre de 2026
+"Mburucuyá, Asunción (Paraguay)",venta,Estudios y apartaestudios,76,71289,,,71289,1829.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mburucuya-asuncion-paraguay,diciembre de 2026
+"Mme. Lynch, Asunción (Paraguay)",venta,todos,157,147000,108000.0,284400.0,147000,1807.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mme-lynch-asuncion-paraguay,diciembre de 2026
+"Mme. Lynch, Asunción (Paraguay)",venta,Apartamentos,119,137500,,,137500,1815.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mme-lynch-asuncion-paraguay,diciembre de 2026
+"Mora Cué, Luque (Paraguay)",venta,todos,53,70892,59865.0,102400.0,70892,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mora-cue-luque-paraguay,diciembre de 2026
+"Mora Cué, Luque (Paraguay)",venta,Casas,52,70892,,,70892,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-mora-cue-luque-paraguay,diciembre de 2026
+"Nazareth, Asunción (Paraguay)",venta,todos,134,258908,154388.0,366250.0,258908,893.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-nazareth-asuncion-paraguay,diciembre de 2026
+"Nazareth, Asunción (Paraguay)",venta,Casas,134,258908,,,258908,893.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-nazareth-asuncion-paraguay,diciembre de 2026
+"Obrero, Asunción (Paraguay)",venta,todos,158,140210,95000.0,165919.0,140210,612.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-obrero-asuncion-paraguay,diciembre de 2026
+"Obrero, Asunción (Paraguay)",venta,Casas,136,140210,,,140210,525.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-obrero-asuncion-paraguay,diciembre de 2026
+Paraguay,venta,todos,30673,149662,94784.0,250000.0,149662,1496.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-paraguay,diciembre de 2026
+Paraguay,venta,Apartamentos,14056,130000,,,130000,1878.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-paraguay,diciembre de 2026
+Paraguay,venta,Casas,14026,212677,,,212677,842.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-paraguay,diciembre de 2026
+Paraguay,venta,Estudios y apartaestudios,2591,67000,,,67000,1894.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-paraguay,diciembre de 2026
+"Pettirossi, Asunción (Paraguay)",venta,todos,129,173293,100081.0,220554.0,173293,628.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-pettirossi-asuncion-paraguay,diciembre de 2026
+"Pettirossi, Asunción (Paraguay)",venta,Apartamentos,39,86101,,,86101,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-pettirossi-asuncion-paraguay,diciembre de 2026
+"Pettirossi, Asunción (Paraguay)",venta,Casas,87,190000,,,190000,541.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-pettirossi-asuncion-paraguay,diciembre de 2026
+"Pinozá, Asunción (Paraguay)",venta,todos,59,160606,119729.0,230000.0,160606,726.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-pinoza-asuncion-paraguay,diciembre de 2026
+"Pinozá, Asunción (Paraguay)",venta,Casas,53,170000,,,170000,719.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-pinoza-asuncion-paraguay,diciembre de 2026
+"Recoleta, Asunción (Paraguay)",venta,todos,1883,130000,84951.0,220429.0,130000,1913.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-recoleta-asuncion-paraguay,diciembre de 2026
+"Recoleta, Asunción (Paraguay)",venta,Apartamentos,1243,125000,,,125000,2000.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-recoleta-asuncion-paraguay,diciembre de 2026
+"Recoleta, Asunción (Paraguay)",venta,Casas,349,350000,,,350000,1000.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-recoleta-asuncion-paraguay,diciembre de 2026
+"Recoleta, Asunción (Paraguay)",venta,Estudios y apartaestudios,291,65905,,,65905,1970.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-recoleta-asuncion-paraguay,diciembre de 2026
+"Republicano, Asunción (Paraguay)",venta,todos,168,118154,58837.0,173293.0,118154,656.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-republicano-asuncion-paraguay,diciembre de 2026
+"Republicano, Asunción (Paraguay)",venta,Casas,123,141785,,,141785,578.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-republicano-asuncion-paraguay,diciembre de 2026
+"Roberto L. Petit, Asunción (Paraguay)",venta,todos,30,153600,135877.0,155963.0,153600,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-roberto-l-petit-asuncion-paraguay,diciembre de 2026
+"Roberto L. Petit, Asunción (Paraguay)",venta,Casas,30,153600,,,153600,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-roberto-l-petit-asuncion-paraguay,diciembre de 2026
+"Sajonia, Asunción (Paraguay)",venta,todos,481,140000,94000.0,190000.0,140000,721.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-sajonia-asuncion-paraguay,diciembre de 2026
+"Sajonia, Asunción (Paraguay)",venta,Apartamentos,109,75000,,,75000,1313.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-sajonia-asuncion-paraguay,diciembre de 2026
+"Sajonia, Asunción (Paraguay)",venta,Casas,356,157539,,,157539,537.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-sajonia-asuncion-paraguay,diciembre de 2026
+"Salvador del Mundo, Asunción (Paraguay)",venta,todos,45,400000,155000.0,490000.0,400000,1153.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-salvador-del-mundo-asuncion-paraguay,diciembre de 2026
+"Salvador del Mundo, Asunción (Paraguay)",venta,Casas,37,490000,,,490000,1153.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-salvador-del-mundo-asuncion-paraguay,diciembre de 2026
+"San Antonio, Asunción (Paraguay)",venta,todos,39,94523,77194.0,118154.0,94523,577.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-antonio-asuncion-paraguay,diciembre de 2026
+"San Antonio, Asunción (Paraguay)",venta,Casas,35,87414,,,87414,602.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-antonio-asuncion-paraguay,diciembre de 2026
+"San Cristóbal, Asunción (Paraguay)",venta,todos,253,330000,220554.0,399000.0,330000,1106.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-cristobal-asuncion-paraguay,diciembre de 2026
+"San Cristóbal, Asunción (Paraguay)",venta,Apartamentos,54,168039,,,168039,1883.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-cristobal-asuncion-paraguay,diciembre de 2026
+"San Cristóbal, Asunción (Paraguay)",venta,Casas,199,350000,,,350000,1028.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-cristobal-asuncion-paraguay,diciembre de 2026
+"San Jorge, Asunción (Paraguay)",venta,todos,439,236308,130000.0,380000.0,236308,1777.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-jorge-asuncion-paraguay,diciembre de 2026
+"San Jorge, Asunción (Paraguay)",venta,Apartamentos,234,159000,,,159000,2245.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-jorge-asuncion-paraguay,diciembre de 2026
+"San Jorge, Asunción (Paraguay)",venta,Casas,185,330831,,,330831,1323.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-jorge-asuncion-paraguay,diciembre de 2026
+San Lorenzo (Paraguay),venta,todos,1245,112804,70892.0,173293.0,112804,815.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-lorenzo-paraguay,diciembre de 2026
+San Lorenzo (Paraguay),venta,Apartamentos,166,72946,,,72946,1237.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-lorenzo-paraguay,diciembre de 2026
+San Lorenzo (Paraguay),venta,Casas,1025,121500,,,121500,752.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-lorenzo-paraguay,diciembre de 2026
+San Lorenzo (Paraguay),venta,Estudios y apartaestudios,54,35750,,,35750,1229.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-lorenzo-paraguay,diciembre de 2026
+"San Pablo, Asunción (Paraguay)",venta,todos,164,202400,133317.0,275000.0,202400,719.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-pablo-asuncion-paraguay,diciembre de 2026
+"San Pablo, Asunción (Paraguay)",venta,Casas,159,204800,,,204800,719.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-pablo-asuncion-paraguay,diciembre de 2026
+"San Roque, Asunción (Paraguay)",venta,todos,359,190622,149662.0,270000.0,190622,858.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-roque-asuncion-paraguay,diciembre de 2026
+"San Roque, Asunción (Paraguay)",venta,Apartamentos,119,168800,,,168800,1039.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-roque-asuncion-paraguay,diciembre de 2026
+"San Roque, Asunción (Paraguay)",venta,Casas,237,212000,,,212000,680.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-roque-asuncion-paraguay,diciembre de 2026
+"San Vicente, Asunción (Paraguay)",venta,todos,490,165000,109026.0,220000.0,165000,838.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-vicente-asuncion-paraguay,diciembre de 2026
+"San Vicente, Asunción (Paraguay)",venta,Apartamentos,131,94523,,,94523,1103.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-vicente-asuncion-paraguay,diciembre de 2026
+"San Vicente, Asunción (Paraguay)",venta,Casas,347,181957,,,181957,658.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-san-vicente-asuncion-paraguay,diciembre de 2026
+"Santa Librada, Asunción (Paraguay)",venta,todos,49,57383,45641.0,119729.0,57383,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-santa-librada-asuncion-paraguay,diciembre de 2026
+"Seminario, Asunción (Paraguay)",venta,todos,35,200000,148256.0,345000.0,200000,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-seminario-asuncion-paraguay,diciembre de 2026
+"Tacumbú, Asunción (Paraguay)",venta,todos,38,118154,88616.0,141785.0,118154,417.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-tacumbu-asuncion-paraguay,diciembre de 2026
+"Tacumbú, Asunción (Paraguay)",venta,Casas,36,118154,,,118154,417.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-tacumbu-asuncion-paraguay,diciembre de 2026
+"Tembetary, Asunción (Paraguay)",venta,todos,104,280000,244185.0,350000.0,280000,977.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-tembetary-asuncion-paraguay,diciembre de 2026
+"Tembetary, Asunción (Paraguay)",venta,Casas,100,280000,,,280000,977.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-tembetary-asuncion-paraguay,diciembre de 2026
+"Terminal, Asunción (Paraguay)",venta,todos,38,165756,103030.0,250000.0,165756,615.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-terminal-asuncion-paraguay,diciembre de 2026
+"Trinidad, Asunción (Paraguay)",venta,todos,489,204800,110000.0,350000.0,204800,1675.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-trinidad-asuncion-paraguay,diciembre de 2026
+"Trinidad, Asunción (Paraguay)",venta,Apartamentos,292,157600,,,157600,1900.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-trinidad-asuncion-paraguay,diciembre de 2026
+"Trinidad, Asunción (Paraguay)",venta,Casas,156,272983,,,272983,1114.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-trinidad-asuncion-paraguay,diciembre de 2026
+"Trinidad, Asunción (Paraguay)",venta,Estudios y apartaestudios,41,45900,,,45900,1688.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-trinidad-asuncion-paraguay,diciembre de 2026
+"Villa Aurelia, Asunción (Paraguay)",venta,todos,396,280000,171332.0,475000.0,280000,1327.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-aurelia-asuncion-paraguay,diciembre de 2026
+"Villa Aurelia, Asunción (Paraguay)",venta,Apartamentos,72,115879,,,115879,1516.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-aurelia-asuncion-paraguay,diciembre de 2026
+"Villa Aurelia, Asunción (Paraguay)",venta,Casas,324,295000,,,295000,1136.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-aurelia-asuncion-paraguay,diciembre de 2026
+"Villa Morra, Asunción (Paraguay)",venta,todos,1397,130000,98800.0,193025.0,130000,1957.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-morra-asuncion-paraguay,diciembre de 2026
+"Villa Morra, Asunción (Paraguay)",venta,Apartamentos,1016,129750,,,129750,1966.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-morra-asuncion-paraguay,diciembre de 2026
+"Villa Morra, Asunción (Paraguay)",venta,Casas,198,405000,,,405000,1224.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-morra-asuncion-paraguay,diciembre de 2026
+"Villa Morra, Asunción (Paraguay)",venta,Estudios y apartaestudios,183,77850,,,77850,2265.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-villa-morra-asuncion-paraguay,diciembre de 2026
+"Virgen de la Asunción, Asunción (Paraguay)",venta,todos,264,186206,113664.0,235960.0,186206,1974.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-de-la-asuncion-asuncion-paraguay,diciembre de 2026
+"Virgen de la Asunción, Asunción (Paraguay)",venta,Apartamentos,167,188068,,,188068,2149.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-de-la-asuncion-asuncion-paraguay,diciembre de 2026
+"Virgen de la Asunción, Asunción (Paraguay)",venta,Casas,39,229914,,,229914,933.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-de-la-asuncion-asuncion-paraguay,diciembre de 2026
+"Virgen de la Asunción, Asunción (Paraguay)",venta,Estudios y apartaestudios,58,90300,,,90300,1462.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-de-la-asuncion-asuncion-paraguay,diciembre de 2026
+"Virgen del Huerto, Asunción (Paraguay)",venta,todos,128,205684,151464.0,280000.0,205684,1992.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-del-huerto-asuncion-paraguay,diciembre de 2026
+"Virgen del Huerto, Asunción (Paraguay)",venta,Apartamentos,78,177999,,,177999,2074.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-del-huerto-asuncion-paraguay,diciembre de 2026
+"Virgen del Huerto, Asunción (Paraguay)",venta,Casas,48,250000,,,250000,955.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-virgen-del-huerto-asuncion-paraguay,diciembre de 2026
+"Vista Alegre, Asunción (Paraguay)",venta,todos,171,165000,122093.0,252062.0,165000,583.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-vista-alegre-asuncion-paraguay,diciembre de 2026
+"Vista Alegre, Asunción (Paraguay)",venta,Casas,149,189047,,,189047,582.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-vista-alegre-asuncion-paraguay,diciembre de 2026
+"Ycuá Satí, Asunción (Paraguay)",venta,todos,1461,150000,94784.0,283570.0,150000,1955.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ycua-sati-asuncion-paraguay,diciembre de 2026
+"Ycuá Satí, Asunción (Paraguay)",venta,Apartamentos,992,144500,,,144500,2041.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ycua-sati-asuncion-paraguay,diciembre de 2026
+"Ycuá Satí, Asunción (Paraguay)",venta,Casas,302,365000,,,365000,1165.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ycua-sati-asuncion-paraguay,diciembre de 2026
+"Ycuá Satí, Asunción (Paraguay)",venta,Estudios y apartaestudios,167,64700,,,64700,1933.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ycua-sati-asuncion-paraguay,diciembre de 2026
+"Ytay, Asunción (Paraguay)",venta,todos,375,75000,54400.0,117000.0,75000,1607.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ytay-asuncion-paraguay,diciembre de 2026
+"Ytay, Asunción (Paraguay)",venta,Apartamentos,230,79000,,,79000,1667.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ytay-asuncion-paraguay,diciembre de 2026
+"Ytay, Asunción (Paraguay)",venta,Casas,35,149662,,,149662,846.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ytay-asuncion-paraguay,diciembre de 2026
+"Ytay, Asunción (Paraguay)",venta,Estudios y apartaestudios,110,57500,,,57500,1645.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-ytay-asuncion-paraguay,diciembre de 2026
+"Zona Aeropuerto, Luque (Paraguay)",venta,todos,201,118154,70200.0,180000.0,118154,826.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-aeropuerto-luque-paraguay,diciembre de 2026
+"Zona Aeropuerto, Luque (Paraguay)",venta,Apartamentos,41,68447,,,68447,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-aeropuerto-luque-paraguay,diciembre de 2026
+"Zona Aeropuerto, Luque (Paraguay)",venta,Casas,156,149662,,,149662,806.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-aeropuerto-luque-paraguay,diciembre de 2026
+"Zona Norte, Fernando de la Mora (Paraguay)",venta,todos,207,152813,116500.0,238154.0,152813,788.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-norte-fernando-de-la-mora-paraguay,diciembre de 2026
+"Zona Norte, Fernando de la Mora (Paraguay)",venta,Apartamentos,41,77194,,,77194,,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-norte-fernando-de-la-mora-paraguay,diciembre de 2026
+"Zona Norte, Fernando de la Mora (Paraguay)",venta,Casas,164,177500,,,177500,714.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-norte-fernando-de-la-mora-paraguay,diciembre de 2026
+"Zona Sur, Fernando de la Mora (Paraguay)",venta,todos,108,133908,108702.0,189047.0,133908,592.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-sur-fernando-de-la-mora-paraguay,diciembre de 2026
+"Zona Sur, Fernando de la Mora (Paraguay)",venta,Casas,96,141785,,,141785,567.0,USD,Paraguay,https://www.aptologia.com/estudios/indice-precios-venta-zona-sur-fernando-de-la-mora-paraguay,diciembre de 2026
